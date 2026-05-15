@@ -131,6 +131,9 @@ SQL concepts used:
 
 # Power BI Dashboard
 
+<img width="1233" height="706" alt="image" src="https://github.com/user-attachments/assets/daf3fe0f-1706-4ddb-b2a0-e754e7396a7c" />
+
+
 ## Dashboard Features
 
 * KPI Cards
